@@ -41,6 +41,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://ciento80grados.com/portfolio/barflow</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ciento80grados.com/portfolio/meditour-maia</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -57,6 +62,11 @@
   </url>
   <url>
     <loc>https://ciento80grados.com/portfolio/senal-ia</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://ciento80grados.com/portfolio/rifa-makia</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
