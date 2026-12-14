@@ -36,6 +36,28 @@ export const CATEGORIES = [
 
 export const PROJECTS = [
   {
+    slug: 'barflow',
+    title: 'Barflow',
+    tag: 'Herramienta · Bares y estancos',
+    category: 'web',
+    year: '2026',
+    role: 'Producto, diseño y desarrollo',
+    desc: 'Sistema para bares y estancos: mesas, rondas, cobros y cierre de turno con conteo ciego, desde el celular.',
+    detail: 'Barflow es un software propio de 180 Grados para bares y estancos, pensado para dejar atrás el cuaderno y el Excel. El turno arranca contando la base de caja; el salón muestra en vivo las mesas y las cuentas de paso; los pedidos se mandan por rondas con el stock al día, y el cobro acepta efectivo, Nequi, Daviplata o Bre-B. Al terminar, el turno se cierra con conteo ciego: quien cuenta la caja no ve lo que espera el sistema, así que cualquier descuadre queda registrado. El dueño tiene su propio panel con las ventas del día, las ventas por hora y los productos por reponer. Está construido en React con Vite y Tailwind sobre Supabase, y se instala en el celular como una app (PWA), con una interfaz en blanco y dorado.',
+    problem: '',
+    result: '',
+    tech: ['React', 'Vite', 'Tailwind', 'Supabase', 'PWA'],
+    link: '',
+    cover: '/portfolio/barflow.webp',
+    gallery: [
+      '/portfolio/barflow-2.webp',
+      '/portfolio/barflow-3.webp',
+      '/portfolio/barflow-4.webp',
+    ],
+    symbol: '○',
+    featured: true,
+  },
+  {
     slug: 'meditour-maia',
     title: 'Maia · MediTour Costa Rica',
     tag: 'Herramienta IA · Agente',
