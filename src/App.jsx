@@ -21,6 +21,7 @@ const PortfolioIndex = lazy(() => import('./pages/PortfolioIndex'))
 const ProjectDetail  = lazy(() => import('./pages/ProjectDetail'))
 const ToolsIndex     = lazy(() => import('./pages/ToolsIndex'))
 const ToolDetail     = lazy(() => import('./pages/ToolDetail'))
+const Privacidad     = lazy(() => import('./pages/Privacidad'))
 
 function Home() {
   useEffect(() => {
@@ -72,6 +73,7 @@ export default function App() {
           <Route path="/guia-hero" element={<GuiaHero />} />
           <Route path="/dashboard" element={<NikeDashboard />} />
           <Route path="/senalia" element={<SeñalIA />} />
+          <Route path="/privacidad" element={<Privacidad />} />
         </Routes>
       </Suspense>
       {/* Rendered outside Routes so it shows on every page. */}

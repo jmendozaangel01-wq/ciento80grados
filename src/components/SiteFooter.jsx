@@ -16,6 +16,7 @@ export default function SiteFooter() {
             <Link to="/portfolio" className="footer-link">Portfolio</Link>
             <Link to="/#noticias" className="footer-link">Noticias</Link>
             <Link to="/#contacto" className="footer-link">Contacto</Link>
+            <Link to="/privacidad" className="footer-link">Política de privacidad</Link>
           </div>
         </div>
       </div>
