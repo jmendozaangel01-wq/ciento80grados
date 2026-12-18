@@ -23,6 +23,7 @@ const STATIC_ROUTES = [
   { path: '/dashboard',   changefreq: 'monthly', priority: '0.6' },
   { path: '/instagram',   changefreq: 'monthly', priority: '0.6' },
   { path: '/guia-hero',   changefreq: 'monthly', priority: '0.6' },
+  { path: '/privacidad',  changefreq: 'yearly',  priority: '0.3' },
 ]
 
 const routes = [
